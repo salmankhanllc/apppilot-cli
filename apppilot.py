@@ -665,7 +665,7 @@ class DbHarness(Harness):
 
     @command("Show a table's columns",
              args=[arg("table", required=True, help="Table name")])
-    def schema(self, state, v):
+    def columns(self, state, v):
         conn = self._connect(state)
         try:
             rows = conn.execute(

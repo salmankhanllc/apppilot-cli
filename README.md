@@ -103,7 +103,7 @@ software deterministically:
 |---|---|
 | `open <file>` | Open (creating if needed) a SQLite database |
 | `tables` | Tables with row counts |
-| `schema <table>` | Column names, types, keys |
+| `columns <table>` | Column names, types, keys |
 | `query <sql>` | Read-only SELECT / WITH / PRAGMA, up to 100 rows |
 | `exec <sql>` | One write statement — backed up first, undoable |
 
