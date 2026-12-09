@@ -1,0 +1,7 @@
+.apppilot/
+demo-work/
+__pycache__/
+*.mp4
+*.jpg
+*.gif
+*.db
